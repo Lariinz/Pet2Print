@@ -148,8 +148,87 @@ footer { margin-top: 44px; text-align: center; }
   padding: 12px; display: flex; align-items: center; justify-content: center; min-width: 0;
 }
 .side-card img { display: block; width: 100%; height: 100%; object-fit: contain; }
-@media (max-width: 700px) {
-  .trio { grid-template-columns: 1fr; }
-  .side-card img { height: auto; max-height: 120px; }
-}
+
 .footer-icon { display: block; width: 8%; height: auto; margin: 34px auto 0; }
+
+/* =========================================
+   MODIFICHE PER SMARTPHONE (Max 700px)
+   ========================================= */
+@media (max-width: 700px) {
+  body {
+    /* Testo base molto più grande per la lettura da mobile */
+    font-size: 28px; 
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  /* Titolo principale (Press Start 2P è già largo, 20px è ottimo) */
+  .hero h1 {
+    font-size: 20px; 
+    line-height: 1.4;
+  }
+
+  /* Paragrafo introduttivo */
+  .hero p { 
+    font-size: 30px; 
+    line-height: 1.2;
+  }
+
+  /* Testo dentro il riquadro "La nostra storia" */
+  .board { 
+    font-size: 30px; 
+    line-height: 1.3;
+    padding: 16px 12px;
+  }
+
+  /* Titolo della finestra "La nostra storia" */
+  .winbody h2 {
+    font-size: 16px;
+  }
+
+  /* Titolo "I NOSTRI PARTNER" */
+  .partners-title {
+    font-size: 14px;
+  }
+
+  /* Mantiene la disposizione a 3 colonne per i partner, riducendo i loghi laterali */
+  .trio { 
+    grid-template-columns: minmax(70px, 1fr) minmax(0, 2.5fr) minmax(70px, 1fr); 
+    gap: 8px; 
+  }
+  
+  .side-card { 
+    padding: 6px; 
+  }
+  
+  .side-card img { 
+    /* Loghi laterali (Netti e Primavera) più piccoli */
+    max-height: 70px; 
+    height: auto;
+  }
+
+  .logo-panel {
+    padding: 8px;
+  }
+
+  .dicitura {
+    font-size: 16px; 
+    margin-top: 10px;
+  }
+
+  /* Tasti Social: forzati su 2 colonne per non stringere troppo il testo */
+  .social {
+    grid-template-columns: 1fr 1fr; 
+    gap: 12px;
+  }
+  
+  .tile {
+    padding: 12px 8px;
+    font-size: 12px; 
+  }
+  
+  .ico svg {
+    width: 64px;
+    height: 64px;
+  }
+}
