@@ -18,215 +18,313 @@ body {
   background-size: 16px 16px;
   color: var(--paper);
   font-family: "VT323", "Courier New", monospace;
-  /* Aumentato il testo base da 22px a 26px per il desktop */
-  font-size: 26px;
+  font-size: 33px;
   line-height: 1.3;
-  padding-top: 28px;
-  padding-bottom: 36px;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-top: 42px;
+  padding-bottom: 54px;
+  padding-left: max(24px, env(safe-area-inset-left, 0px));
+  padding-right: max(24px, env(safe-area-inset-right, 0px));
 }
 
-header, main, footer { max-width: 1100px; margin: 0 auto; min-width: 0; }
+header, main, footer { max-width: 1600px; margin: 0 auto; min-width: 0; }
 
-header { text-align: center; padding-bottom: 4px; }
-.logo { display: block; width: min(220px, 60%); height: auto; margin: 0 auto; }
+header { text-align: center; padding-bottom: 6px; }
+.logo { display: block; width: min(330px, 60%); height: auto; margin: 0 auto; }
 
-.hero { padding: 26px 0 24px; text-align: center; }
+.hero { padding: 39px 0 36px; text-align: center; }
 .hero h1 {
   font-family: "Press Start 2P", monospace;
   font-weight: normal;
-  /* Leggermente più grande per il desktop */
-  font-size: clamp(18px, 4.5vw, 34px);
+  font-size: clamp(24px, 6vw, 45px);
   line-height: 1.5;
-  margin: 0 0 16px;
+  margin: 0 0 24px;
   text-wrap: balance;
 }
 .hero h1 em { font-style: normal; color: var(--green); }
-/* Paragrafo introduttivo più grande */
-.hero p { margin: 0 auto; max-width: 60ch; font-size: 30px; color: #cfccc0; }
+.hero p { margin: 0 auto; max-width: 60ch; font-size: 45px; color: #cfccc0; }
 
 .dots {
-  height: 12px; margin: 8px 0 26px;
-  background-image: radial-gradient(var(--green) 2px, transparent 2.5px);
-  background-size: 18px 12px;
+  height: 18px; margin: 12px 0 39px;
+  background-image: radial-gradient(var(--green) 2.5px, transparent 3px);
+  background-size: 27px 18px;
   opacity: .7;
 }
 
-.grid { display: grid; grid-template-columns: 1fr; gap: 26px; }
+.grid { display: grid; grid-template-columns: 1fr; gap: 39px; }
 
 .win {
   background: var(--paper);
   color: var(--ink);
   border: 3px solid;
   border-color: #fff var(--ink-deep) var(--ink-deep) #fff;
-  box-shadow: 6px 6px 0 #000;
+  box-shadow: 9px 9px 0 #000;
   min-width: 0;
 }
 .titlebar {
-  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
   background: var(--blue);
   border-bottom: 3px solid var(--ink-deep);
-  padding: 8px 8px 8px 10px;
+  padding: 12px 12px 12px 15px;
   font-family: "Press Start 2P", monospace;
-  font-size: 12px;
+  font-size: 15px;
   color: var(--ink-deep);
   min-width: 0;
 }
 .titlebar .title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
-.btns { display: flex; gap: 4px; flex: none; }
+.btns { display: flex; gap: 6px; flex: none; }
 .btns span {
-  width: 18px; height: 18px; display: grid; place-items: center;
-  background: var(--paper); border: 2px solid var(--ink-deep);
-  font-family: "Press Start 2P", monospace; font-size: 8px; line-height: 1;
+  width: 24px; height: 24px; display: grid; place-items: center;
+  background: var(--paper); border: 3px solid var(--ink-deep);
+  font-family: "Press Start 2P", monospace; font-size: 10px; line-height: 1;
 }
-.winbody { padding: 18px; min-width: 0; }
+.winbody { padding: 27px; min-width: 0; }
 .winbody h2 {
   font-family: "Press Start 2P", monospace; font-weight: normal;
-  /* Titolo interno più grande */
-  font-size: 15px; line-height: 1.6; margin: 0 0 12px; color: var(--ink-deep);
+  font-size: 19px; line-height: 1.6; margin: 0 0 18px; color: var(--ink-deep);
 }
 
 .board {
   white-space: pre-wrap; word-break: break-word;
   background: #fff; color: var(--ink-deep);
   border: 3px solid; border-color: var(--dim) #fff #fff var(--dim);
-  padding: 18px; 
-  font-size: 30px;
+  padding: 21px; 
+  font-size: 36px;
   line-height: 1.35;
 }
 
 .social {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 18px; padding: 8px 0;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 27px; padding: 12px 0;
 }
 .tile {
-  display: flex; flex-direction: column; align-items: center; gap: 12px;
-  padding: 18px 10px 14px;
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+  padding: 27px 15px 21px;
   border: 3px solid var(--ink-deep);
-  box-shadow: 4px 4px 0 var(--ink-deep);
+  box-shadow: 6px 6px 0 var(--ink-deep);
   text-decoration: none; color: var(--ink-deep);
   font-family: "Press Start 2P", monospace; 
-  /* Testo tasti social più grande */
-  font-size: 12px; line-height: 1.4;
+  font-size: 15px; line-height: 1.4;
   min-width: 0;
 }
-.tile:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--ink-deep); }
-.tile:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink-deep); }
+.tile:hover { transform: translate(-3px, -3px); box-shadow: 9px 9px 0 var(--ink-deep); }
+.tile:active { transform: translate(3px, 3px); box-shadow: 1.5px 1.5px 0 var(--ink-deep); }
 .t-green { background: var(--green); }
 .t-blue { background: var(--blue); }
 .t-lime { background: var(--lime); }
 .t-pink { background: #D62976 ;}
-.ico svg { display: block; width: 84px; height: 84px; }
+.ico svg { display: block; width: 114px; height: 114px; }
 
-footer { margin-top: 44px; text-align: center; }
+footer { margin-top: 66px; text-align: center; }
 .partners-title {
   font-family: "Press Start 2P", monospace; 
-  font-size: 13px; line-height: 1.6;
-  color: var(--green); margin: 0 0 16px;
+  font-size: 16px; line-height: 1.6;
+  color: var(--green); margin: 0 0 24px;
 }
 .logo-panel {
   background: #fff; color: var(--ink-deep);
-  border: 3px solid var(--ink-deep); box-shadow: 6px 6px 0 #000;
-  padding: 18px 18px 14px; margin: 0 auto; max-width: 960px;
+  border: 3px solid var(--ink-deep); box-shadow: 9px 9px 0 #000;
+  padding: 27px 27px 21px; margin: 0 auto; max-width: 1400px;
 }
 .logo-panel img { display: block; width: 100%; height: auto; }
 .strip-panel {
   background: #fff; color: var(--ink-deep);
-  border: 3px solid var(--ink-deep); box-shadow: 6px 6px 0 #000;
-  padding: 14px; margin: 0 auto 26px; max-width: 960px;
+  border: 3px solid var(--ink-deep); box-shadow: 9px 9px 0 #000;
+  padding: 21px; margin: 0 auto 39px; max-width: 1400px;
 }
 .strip-panel img { display: block; width: 100%; height: auto; }
 .dicitura {
-  margin: 14px 0 0; 
-  font-size: 22px; line-height: 1.3; color: var(--ink-deep);
+  margin: 21px 0 0; 
+  font-size: 27px; line-height: 1.3; color: var(--ink-deep);
   text-align: center;
 }
 .trio {
-  display: grid; grid-template-columns: minmax(120px, 1fr) minmax(0, 3fr) minmax(120px, 1fr);
-  gap: 18px; align-items: stretch; max-width: 960px; margin: 0 auto;
+  display: grid; grid-template-columns: minmax(180px, 1fr) minmax(0, 3fr) minmax(180px, 1fr);
+  gap: 27px; align-items: stretch; max-width: 1400px; margin: 0 auto;
 }
 .trio .center-card { margin: 0; max-width: none; }
 .side-card {
-  background: #fff; border: 3px solid var(--ink-deep); box-shadow: 6px 6px 0 #000;
-  padding: 12px; display: flex; align-items: center; justify-content: center; min-width: 0;
+  background: #fff; border: 3px solid var(--ink-deep); box-shadow: 9px 9px 0 #000;
+  padding: 18px; display: flex; align-items: center; justify-content: center; min-width: 0;
 }
 .side-card img { display: block; width: 100%; height: 100%; object-fit: contain; }
 
-.footer-icon { display: block; width: 8%; height: auto; margin: 34px auto 0; }
+.footer-icon { display: block; width: 8%; height: auto; margin: 51px auto 0; }
 
-/* =========================================
-   MODIFICHE PER SMARTPHONE (Max 700px)
-   ========================================= */
 @media (max-width: 700px) {
   body {
-    /* Testo base mobile */
-    font-size: 28px; 
-    padding-left: 10px;
-    padding-right: 10px;
+    font-size: 32px; 
+    line-height: 1.35;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 32px;
   }
 
+  .logo { width: min(250px, 70%); }
+  
+  .hero { padding: 30px 0 28px; }
+
   .hero h1 {
-    font-size: 20px; 
+    font-size: 22px; 
     line-height: 1.4;
+    margin-bottom: 18px;
   }
 
   .hero p { 
-    font-size: 30px; 
-    line-height: 1.2;
+    font-size: 34px; 
+    line-height: 1.25;
   }
 
-  /* Testo dentro il riquadro "La nostra storia" */
-  .board { 
-    font-size: 30px; 
-    line-height: 1.3;
-    padding: 16px 12px;
+  .dots { margin: 10px 0 30px; }
+
+  .grid { gap: 32px; }
+
+  .titlebar { 
+    font-size: 13px; 
+    padding: 10px; 
+  }
+  .btns span { 
+    width: 20px; height: 20px; font-size: 9px; 
   }
 
+  .winbody { padding: 20px; }
+  
   .winbody h2 {
-    font-size: 16px;
+    font-size: 18px;
+    margin-bottom: 16px;
+  }
+
+  .board { 
+    font-size: 34px; 
+    line-height: 1.35;
+    padding: 18px 14px;
   }
 
   .partners-title {
-    font-size: 14px;
+    font-size: 16px;
+    margin-bottom: 20px;
   }
 
   .trio { 
-    grid-template-columns: minmax(70px, 1fr) minmax(0, 2.5fr) minmax(70px, 1fr); 
-    gap: 8px; 
+    grid-template-columns: minmax(65px, 1fr) minmax(0, 2.5fr) minmax(65px, 1fr); 
+    gap: 10px; 
   }
   
   .side-card { 
     padding: 6px; 
+    box-shadow: 4px 4px 0 #000;
   }
   
   .side-card img { 
-    max-height: 70px; 
+    max-height: 80px; 
     height: auto;
   }
 
   .logo-panel {
-    padding: 8px;
+    padding: 10px;
+    box-shadow: 4px 4px 0 #000;
   }
 
   .dicitura {
-    font-size: 16px; 
-    margin-top: 10px;
+    font-size: 18px; 
+    margin-top: 12px;
   }
 
-  /* Tasti Social: forzati su 2 colonne */
   .social {
     grid-template-columns: 1fr 1fr; 
-    gap: 12px;
+    gap: 14px;
   }
   
   .tile {
-    padding: 12px 8px;
-    font-size: 12px; 
+    padding: 16px 10px;
+    font-size: 13px; 
+    box-shadow: 4px 4px 0 var(--ink-deep);
   }
   
   .ico svg {
-    width: 64px;
-    height: 64px;
+    width: 72px;
+    height: 72px;
   }
+
+  footer { margin-top: 50px; }
+  .footer-icon { margin: 40px auto 0; }
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(26, 26, 26, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease-in-out;
+  padding: 20px;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal-win {
+  width: 100%;
+  max-width: 500px;
+  transform: scale(0.8);
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 9px 9px 0 #000;
+}
+
+.modal-overlay.active .modal-win {
+  transform: scale(1);
+}
+
+.modal-body {
+  text-align: center;
+  padding: 30px 20px 20px;
+}
+
+.angry-face svg {
+  display: block;
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 20px;
+}
+
+.modal-body h2 {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: var(--ink-deep);
+}
+
+.modal-btn {
+  font-family: "Press Start 2P", monospace;
+  font-size: 12px;
+  background: var(--blue);
+  color: var(--ink-deep);
+  border: 3px solid var(--ink-deep);
+  box-shadow: 4px 4px 0 var(--ink-deep);
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: all 0.1s;
+  margin: 0 auto;
+  display: block;
+}
+
+.modal-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--ink-deep);
+}
+
+.modal-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink-deep);
+}
+
+/* Adattamento mobile per il popup */
+@media (max-width: 700px) {
+  .modal-body h2 { font-size: 22px; }
+  .modal-btn { font-size: 14px; padding: 14px 24px; }
+  .angry-face svg { width: 120px; height: 120px; }
 }
