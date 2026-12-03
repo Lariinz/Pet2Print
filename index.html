@@ -27,7 +27,6 @@
   <div class="dots" aria-hidden="true"></div>
 
   <div class="grid">
-    <!-- CHI SIAMO: modifica qui il testo -->
     <section class="win" aria-labelledby="boardTitle">
       <div class="titlebar">
         <span class="title" id="boardTitle">CHI_SIAMO.EXE</span>
@@ -35,7 +34,7 @@
       </div>
       <div class="winbody">
         <h2>La nostra storia</h2>
-        <div class="board">Siamo un gruppo informale di Santeramo in Colle,  Nunzio, Lorenzo, Marco, Giulia e Noemi accomunati dalla passione per l'innovazione tecnologica, la sostenibilità e la voglia di fare qualcosa di concreto per il nostro territorio. Crediamo che la tutela dell'ambiente e l'economia circolare non debbano restare concetti astratti da leggere sui libri, ma possano diventare esperienze vere, che si toccano con le mani. È da questa idea che è nato PET2Print ReLife, un progetto che mette in rete giovani, scuole e realtà sociali della nostra comunità.
+        <div class="board">Siamo un gruppo informale di Santeramo in Colle, Nunzio, Lorenzo, Marco, Giulia e Noemi accomunati dalla passione per l'innovazione tecnologica, la sostenibilità e la voglia di fare qualcosa di concreto per il nostro territorio. Crediamo che la tutela dell'ambiente e l'economia circolare non debbano restare concetti astratti da leggere sui libri, ma possano diventare esperienze vere, che si toccano con le mani. È da questa idea che è nato PET2Print ReLife, un progetto che mette in rete giovani, scuole e realtà sociali della nostra comunità.
 
 Il cuore del progetto è una cosa semplice prendere un rifiuto di tutti i giorni, la bottiglia di plastica PET, e trasformarlo in una risorsa creativa e didattica. Lo facciamo con un percorso di dodici mesi. Raccogliamo le bottiglie direttamente nelle scuole coinvolte e, con processi meccanici di taglio ed estrusione, le trasformiamo in filamento plastico pronto per la stampa 3D. Poi arriva la parte più bella gli studenti dell'I.C. "San Francesco d'Assisi - F. Netti" imparano le basi della modellazione e della stampa 3D e usano proprio quel filamento riciclato per creare nuovi oggetti. Accanto a loro ci sono i ragazzi dell'associazione La Primavera APS, che li affiancano nel lavoro e aiutano a far sentire tutti parte del gruppo, perché l'inclusione e il sostegno tra pari sono importanti quanto la tecnologia.
 
@@ -45,7 +44,7 @@ Quello che vogliamo dimostrare è che la sostenibilità si può fare con le mani
       </div>
     </section>
 
-    <!-- SOCIAL: cambia i link nei tasti qui sotto -->
+    <!-- SOCIAL -->
     <section class="win" aria-labelledby="socialTitle">
       <div class="titlebar">
         <span class="title" id="socialTitle">SOCIAL.EXE</span>
@@ -77,18 +76,32 @@ Quello che vogliamo dimostrare è che la sostenibilità si può fare con le mani
 
   <div class="trio">
     <div class="side-card">
-      <img src="img/netti.png" alt="APS Francesco Netti, Santeramo in Colle (BA)">
+      <img src="img/netti.png" alt="APS Francesco Netti, Santeramo in Colle (BA)" loading="lazy">
     </div>
     <div class="logo-panel center-card">
-      <img src="img/loghi_istituzionali.png" alt="GO!, Coesione Italia 21-27, Unione Europea, Repubblica Italiana, Regione Puglia, ARTI Puglia">
+      <img src="img/loghi_istituzionali.png" alt="GO!, Coesione Italia 21-27, Unione Europea, Repubblica Italiana, Regione Puglia, ARTI Puglia" loading="lazy">
       <p class="dicitura">Vincitore Bando GO! - Iniziativa realizzata con il contributo del Programma FSE+, Fondo Sociale Europeo Plus di Regione Puglia, Priorità VII</p>
     </div>
     <div class="side-card">
-      <img src="img/primavera.png" alt="La Primavera APS">
+      <img src="img/primavera.png" alt="La Primavera APS" loading="lazy">
     </div>
   </div>
 
-  <img class="footer-icon" src="img/icon_white.png" alt="Icona Pet2Print">
+  <img class="footer-icon" src="img/icon_white.png" alt="Icona Pet2Print" loading="lazy">
 </footer>
+
+<div class="modal-overlay" id="readModal" aria-hidden="true">
+  <div class="win modal-win" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="titlebar">
+      <span class="title" id="modalTitle">ATTENZIONE.EXE</span>
+      <span class="btns" aria-hidden="true"><span>_</span><span>□</span><span>x</span></span>
+    </div>
+    <div class="winbody modal-body">
+      <div class="angry-face" id="angryFace" aria-hidden="true"></div>
+      <h2>Hai letto tutto?!</h2>
+      <button class="modal-btn" id="closeModal">NO</button>
+    </div>
+  </div>
+</div>
 
 <script src="script.js"></script>
